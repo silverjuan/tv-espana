@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "canales": [
   {
    "id": "la1",
@@ -225,16 +225,6 @@
    "mediaset": "mitele-comedia"
   },
   {
-   "id": "mtcalle",
-   "n": "En la calle",
-   "cat": "programas",
-   "num": 38,
-   "urls": [],
-   "tdt": null,
-   "epg": "Mitele_Calle.TV",
-   "mediaset": "mitele-en-la-calle"
-  },
-  {
    "id": "mtseries",
    "n": "Top Series",
    "cat": "programas",
@@ -439,28 +429,6 @@
    "desc": "Películas, las 24 horas"
   },
   {
-   "id": "gh24h1",
-   "n": "Gran Hermano 24h 1",
-   "cat": "programas",
-   "num": 43,
-   "urls": [],
-   "tdt": null,
-   "epg": null,
-   "mediaset": "gh-24h-1",
-   "desc": "Gran Hermano en directo, las 24 horas"
-  },
-  {
-   "id": "gh24h2",
-   "n": "Gran Hermano 24h 2",
-   "cat": "programas",
-   "num": 44,
-   "urls": [],
-   "tdt": null,
-   "epg": null,
-   "mediaset": "gh-24h-2",
-   "desc": "Gran Hermano en directo, las 24 horas"
-  },
-  {
    "id": "mtviajes",
    "n": "Viajes",
    "cat": "programas",
@@ -470,6 +438,56 @@
    "epg": "Mitele_Viajes.TV",
    "mediaset": "mitele-viajes",
    "desc": "Planeta Calleja, Viajeros Cuatro y Callejeros Viajeros"
+  },
+  {
+   "id": "bom-cine",
+   "n": "BOM Cine",
+   "cat": "peliculas",
+   "num": 59,
+   "urls": [
+    "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+   ],
+   "tdt": "BOM Cine"
+  },
+  {
+   "id": "squirrel",
+   "n": "Squirrel",
+   "cat": "peliculas",
+   "num": 60,
+   "urls": [
+    "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+   ],
+   "tdt": "Squirrel"
+  },
+  {
+   "id": "euronews",
+   "n": "Euronews",
+   "cat": "noticias",
+   "num": 61,
+   "urls": [
+    "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8"
+   ],
+   "tdt": "Euronews"
+  },
+  {
+   "id": "24h-canarias",
+   "n": "24h Canarias",
+   "cat": "noticias",
+   "num": 64,
+   "urls": [
+    "https://ztnr.rtve.es/ztnr/5473142.m3u8"
+   ],
+   "tdt": "24h Canarias"
+  },
+  {
+   "id": "24h-catalunya",
+   "n": "24h Catalunya",
+   "cat": "noticias",
+   "num": 65,
+   "urls": [
+    "https://ztnr.rtve.es/ztnr/4952053.m3u8"
+   ],
+   "tdt": "24h Catalunya"
   }
  ]
 }
