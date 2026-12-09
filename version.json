@@ -1,5 +1,5 @@
 {
- "nombre": "2.4",
- "novedades": "Novedades de la versión 2.4:\n• Las actualizaciones vuelven a llegar solas: la app ya no depende del límite de consultas de GitHub, que en algunas redes se gastaba\n• También busca versión nueva al volver a la app, no sólo al abrirla\n• Si algún día no puede comprobarlo, el aviso dice el motivo exacto",
- "apk": "https://github.com/silverjuan/tv-espana/releases/download/v2.4/TV.apk"
+ "nombre": "2.5",
+ "novedades": "Mediaset cambió de plataforma y sus canales dejaron de verse. Arreglado.\n\n• Telecinco, Cuatro, FDF, Divinity, Energy, Be Mad, Boing y los de Mitele\n  vuelven a pedir permiso por la vía nueva de Mediaset.\n• 5 canales nuevos: Euronews, 24h Canarias, 24h Catalunya, BOM Cine y Squirrel.\n• Fuera 3 que Mediaset ya no emite: Gran Hermano 24h (1 y 2) y En la calle.\n• La app sigue avisando sola de versiones nuevas al abrirla.",
+ "apk": "https://github.com/silverjuan/tv-espana/releases/download/v2.5/TV.apk"
 }
